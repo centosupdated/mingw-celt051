@@ -1,0 +1,11 @@
+--- celt-0.5.1.3/libcelt/Makefile.am.orig	2010-08-07 23:56:53.668270934 +0200
++++ celt-0.5.1.3/libcelt/Makefile.am	2010-08-07 23:57:05.491145959 +0200
+@@ -22,7 +22,7 @@
+ 
+ #noinst_HEADERS =
+ 
+-libcelt@PACKAGE_APPEND@_la_LDFLAGS = -version-info @CELT_LT_CURRENT@:@CELT_LT_REVISION@:@CELT_LT_AGE@
++libcelt@PACKAGE_APPEND@_la_LDFLAGS = -version-info @CELT_LT_CURRENT@:@CELT_LT_REVISION@:@CELT_LT_AGE@ -no-undefined
+ 
+ noinst_HEADERS = _kiss_fft_guts.h arch.h bands.h fixed_c5x.h fixed_c6x.h \
+ 	cwrs.h ecintrin.h entcode.h entdec.h entenc.h fixed_generic.h float_cast.h \
