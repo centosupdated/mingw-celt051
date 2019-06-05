@@ -22,7 +22,7 @@ Patch1:         celt051-tests-makefile-fix.patch
 Patch2:         celt051-build-a-dll-for-win32.patch
 
 BuildArch:      noarch
-ExclusiveArch: %{ix86} x86_64
+ExclusiveArch: %{ix86} x86_64 %{arm}
 
 BuildRequires:  mingw32-filesystem >= 95
 BuildRequires:  mingw32-gcc
